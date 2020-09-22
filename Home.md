@@ -16,9 +16,9 @@ Keywords: OS hardening, Linux, and security enhancement.
 4-On the Security and Performance of Proof of Work Blockchains 713
 5- Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures 581
 
-5 top researchers (H Index) (label:computer_security)
-1-[Dan Boneh](https://scholar.google.com/citations?hl=en&user=MwLqCs4AAAAJ)
- 
+## 5 top researchers (H Index) (label:computer_security)
+[Dan Boneh](https://scholar.google.com/citations?hl=en&user=MwLqCs4AAAAJ)
+
 
 
 
