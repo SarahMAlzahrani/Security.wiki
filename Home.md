@@ -17,9 +17,15 @@ Keywords: OS hardening, Linux, and security enhancement.
 5- Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures 581
 
 ## 5 top researchers (H Index) (label:computer_security)
-[Dan Boneh](https://scholar.google.com/citations?hl=en&user=MwLqCs4AAAAJ)
+1. [Dan Boneh](https://scholar.google.com/citations?hl=en&user=MwLqCs4AAAAJ)
+2. [Detmar Straub](https://scholar.google.com/citations?hl=en&user=YMWhx1gAAAAJ)
+3. [Adrian Perrig](https://scholar.google.com/citations?hl=en&user=n-Oret4AAAAJ)
+4. [Jonathan Smith](https://scholar.google.com/citations?hl=en&user=aF8rREMAAAAJ)
+5. [David Wagner](https://scholar.google.com/citations?hl=en&user=67kghxAAAAAJ)
 
 
 
 
 
+
+***
