@@ -1,6 +1,7 @@
 # literature survey
 list good resources for deep understand the research area
-`Keywords: OS hardening, Linux, and security enhancement.`
+`Keywords: OS hardening, Linux, and security enhancement.
+info obtain through google scholar  `
 
 ## 5 top journal/conferences: 
 1. ACM Symposium on Computer and Communications Security
