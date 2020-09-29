@@ -1,6 +1,6 @@
 # literature survey
 list good resources for deep understand the research area
-`Keywords: OS hardening, Linux, and security enhancement.
+`Keywords: OS hardening, Internet-of-Things, and security enhancement.
 info obtain through google scholar  `
 
 ## 5 top journal/conferences: 
@@ -25,8 +25,12 @@ info obtain through google scholar  `
 5. [David Wagner](https://scholar.google.com/citations?hl=en&user=67kghxAAAAAJ)
 
 
-
-
+# 5 research papers
+* [Building Hardened Internet-of-Things Clients with Language-Theoretic Security](https://ieeexplore.ieee.org/abstract/document/8227297)
+* [System Hardening and Security Monitoring for IoT Devices to Mitigate IoT Security Vulnerabilities and Threats](http://itiis.org/digital-library/manuscript/file/21691/TIISVol12No2-22.pdf)
+* [Protecting IoT from Mirai botnets; IoT device hardening](http://proc.conisar.org/2017/pdf/4518.pdf)
+* [Testing And Hardening IoT Devices Against the Mirai Botnet](https://ieeexplore.ieee.org/abstract/document/9138887)
+* [Internet of Things Device Hardening Using Shodan.io and ShoVAT: A Survey](https://ieeexplore.ieee.org/abstract/document/8834072)
 
 
 ***
