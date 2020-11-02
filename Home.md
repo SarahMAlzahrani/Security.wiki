@@ -34,3 +34,15 @@ info obtain through google scholar  `
 
 
 ***
+[Building Hardened Internet-of-Things Clients with Language-Theoretic Security](https://ieeexplore.ieee.org/abstract/document/8227297)
+
+### Problems/Pains
+ Unprincipled input handling in IoT clients has caused vulnerabilities
+### Aims/Objectives
+Build LangSeccompliant IoT clients in order to build secure input-handling 
+### Methodology/Approach
+Applying the Language-theoretic Security (LangSec) philosophy
+### Implementation/prototyping or data collection/access
+### Validation and outcome
+After experience the implementation, it is efficient to  handle large datasets of sequential XMPP and MQTT messages
+### Contribution
