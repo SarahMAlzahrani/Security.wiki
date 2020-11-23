@@ -46,3 +46,7 @@ Applying the Language-theoretic Security (LangSec) philosophy
 ### Validation and outcome
 After experience the implementation, it is efficient to  handle large datasets of sequential XMPP and MQTT messages
 ### Contribution
+
+
+# Review of a research paper
+In the paper, " Building Hardened Internet-of-Things Clients with Language-theoretic Security," the authors discuss about unprincipled input handling that has caused vulnerabilities in the Internet of Things (IoT). They tried to address this problem by presenting a methodology to build secure input-handling functionality for application-layer IoT protocols by applying the Language-theoretic Security (LangSec) philosophy. Finally, they tested their client on the XMPP and MQTT protocols. Their client correctly recognizes all valid messages with respect to CPU time. From my perspective, this paper is well addressing the widespread problem of unprincipled input handling in IoT clients where they focused on the popular application-layer IoT protocols and the recently known vulnerabilities in IoT protocols.
